@@ -1,0 +1,338 @@
+body {
+    margin: 0
+}
+.navbar {
+    height: 90px;
+    width: 100%;
+    display: flex;
+}
+.left {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 100px;
+}
+.middle {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.right {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 100px;
+}
+.dropbtn {
+    background-color: white;
+    color: black;
+    padding: 16px;
+    font-size: 20px;
+    border: none;
+    cursor: pointer
+}
+.account {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #00baf2;
+    padding: 2px 2px 2px 20px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+}
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+.dropdown-content a:hover {background-color: #f1f1f1}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+.pay_ui {
+    height: 600px;
+    width: 100%;
+    display: flex;
+    margin-top: 25px;
+}
+.pay_info{
+    height: 100%;
+    width: 60%;
+    margin-left: 100px;
+}
+.pay_image{
+    height: 100%;
+    width: 30%;
+    margin-right: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.pay_image img {
+    max-height: 100%; 
+    max-width: 100%; 
+    object-fit: contain; 
+}
+.ruppee_img{
+    height: 75px;
+    width: 12%;
+}
+.ruppee_img img {
+    max-height: 100%; 
+    max-width: 100%; 
+    object-fit: contain; 
+}
+.pay_info_ruppee{
+    display:flex;
+    width: 100%;
+}
+#ruppee_font{
+    font-size: 22px;
+}
+.pay_info_text{
+    margin-left: 30px;
+}
+#info_font{
+    font-size: 70px;
+    font: bolder;
+    color: #00baf2;
+}
+#extra_font{
+    font-size: 25px;
+    color: #002970;
+}
+.payment_container{
+    width: 95%;
+    height: 650px;
+    margin: 30px;
+    border: red;
+    display: inline;
+    /*background-color: teal;*/
+    justify-content: center;
+}
+#white_space{
+    color: white;
+}
+#payto_heading{
+    color: #002970;
+}
+.search-container {
+    width: 70%;
+    height: 60px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin-left: 290px;
+    margin-bottom: 30px;
+}
+#search-bar {
+    width: 60%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+.search-results {
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    max-height: 200px;
+    overflow-y: auto;
+    display: none;
+}
+.search-results li {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+.search-results li:hover {
+    background-color: #ddd;
+}
+.input-container {
+    width: 70%;
+    height: 60px;
+    margin-left: 20px;
+    margin-bottom: 30px;;
+    display: flex;
+    justify-content: center;
+}
+input[type="number"] {
+    margin-top: 5px;
+    padding: 8px;
+    font-size: 16px;
+    width: 200px; /* Adjust based on your preference */
+}
+/* Style for the dropdown container */
+.dropdown_bank {
+    width: 70%;
+    height: 60px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+/* Style for the clickable text field */
+/* Style for the dropdown container */
+.dropdown_bank {
+    width: 70%;
+    height: 60px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin-left: 175px;
+    margin-bottom: 30px;
+}
+
+/* Style for the clickable text field */
+.dropbtn_bank {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    color: #333;
+    padding: 10px 15px;
+    cursor: pointer;
+    width: 50%;
+}
+
+/* Style for the dropdown content */
+.dropdown-content_bank {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    top: 100%; /* Position the dropdown content below the button */
+}
+
+/* Style for the dropdown items */
+.dropdown-content_bank a {
+    color: #333;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block; /* Display the dropdown items in a vertical fashion */
+}
+
+/* Style for the dropdown items on hover */
+.dropdown-content_bank a:hover {
+    background-color: #ddd;
+}
+
+/* Show the dropdown content when the dropdown is clicked */
+.show {
+    display: block;
+}
+.pin-container {
+    display: flex;
+    align-items: center;
+    height: 60px;
+    margin-bottom: 30px;
+    margin-left: 390px;
+  }
+
+  .pin-input {
+    width: 40px; /* Adjust as needed */
+    height: 40px; /* Adjust as needed */
+    margin: 0 5px; /* Adjust as needed */
+    text-align: center;
+    font-size: 20px; /* Adjust as needed */
+    border: none;
+    border-radius: 50%; /* Makes the input round */
+    outline: none;
+    background-color: #f0f0f0; /* Adjust as needed */
+  }
+
+  .pin-input:focus {
+    background-color: #fff; /* Adjust as needed */
+  }
+.pay_button{
+    width: 100%;
+    height: 35px;
+    color: #002970;
+    margin-left: 650px;
+    margin-bottom: 60px;
+}
+#pay{
+    width: 15%;
+    height: 60px;
+}
+.bank_container{
+    width: 100%;
+    height: 1000px;
+    display: inline;
+}
+.receiver_acc{
+    display: flex;
+    margin-left: 290px;
+    margin-bottom: 30px;
+}
+#receiver-account-number{
+    width: 25%;
+    height: 45px;
+}
+.receiver_IFSC{
+    display: flex;
+    margin-left: 370px;
+}
+#receiver-ifsc-code{
+    width: 25%;
+    height: 45px;
+}
+.receiver_bank{
+    display: flex;
+    margin-left: 360px;
+}
+#bank-name{
+    width: 25%;
+    height: 45px;
+}
+.receiver_branch{
+    display: flex;
+    margin-bottom: 30px;
+    margin-left: 420px;
+}
+#branch{
+    width: 25%;
+    height: 45px;
+}
+.error-message-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.error-message {
+    color: red;
+    font-size: 35px;
+    margin-left: 650px;
+    margin-bottom: 30px;
+    white-space: nowrap;
+    animation: marquee 10s linear infinite;
+}
+
+
